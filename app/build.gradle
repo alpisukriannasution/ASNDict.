@@ -1,0 +1,42 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.asnproject.asndict'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.asnproject.asndict"
+        minSdk 26
+        targetSdk 34
+        versionCode 5
+        versionName "1.4"
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+        }
+    }
+
+    // Nama file APK hasil build: "ASN Dict. v<versionName>.apk".
+    applicationVariants.all { variant ->
+        variant.outputs.all { output ->
+            outputFileName = "ASN Dict. v${variant.versionName}.apk"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.readystatesoftware.sqliteasset:sqliteassethelper:2.0.1'
+
+    testImplementation 'junit:junit:4.13.2'
+}

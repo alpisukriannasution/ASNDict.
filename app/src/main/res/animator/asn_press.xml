@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Umpan balik sentuh: ikon sedikit mengecil dan memudar saat ditekan, lalu kembali halus. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <set android:ordering="together">
+            <objectAnimator
+                android:duration="90"
+                android:interpolator="@interpolator/asn_ease_standard"
+                android:propertyName="scaleX"
+                android:valueTo="0.9"
+                android:valueType="floatType" />
+            <objectAnimator
+                android:duration="90"
+                android:interpolator="@interpolator/asn_ease_standard"
+                android:propertyName="scaleY"
+                android:valueTo="0.9"
+                android:valueType="floatType" />
+            <objectAnimator
+                android:duration="90"
+                android:interpolator="@interpolator/asn_ease_standard"
+                android:propertyName="alpha"
+                android:valueTo="0.7"
+                android:valueType="floatType" />
+        </set>
+    </item>
+    <item>
+        <set android:ordering="together">
+            <objectAnimator
+                android:duration="160"
+                android:interpolator="@interpolator/asn_ease_standard"
+                android:propertyName="scaleX"
+                android:valueTo="1"
+                android:valueType="floatType" />
+            <objectAnimator
+                android:duration="160"
+                android:interpolator="@interpolator/asn_ease_standard"
+                android:propertyName="scaleY"
+                android:valueTo="1"
+                android:valueType="floatType" />
+            <objectAnimator
+                android:duration="160"
+                android:interpolator="@interpolator/asn_ease_standard"
+                android:propertyName="alpha"
+                android:valueTo="1"
+                android:valueType="floatType" />
+        </set>
+    </item>
+</selector>

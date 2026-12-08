@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/asn_bg_base"
+    android:orientation="vertical">
+    <include layout="@layout/partial_toolbar_main" />
+    <include layout="@layout/partial_search_bar" />
+    <TextView
+        android:id="@+id/text_msg"
+        style="@style/ASN.Text.Body.M"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/asn_margin_screen"
+        android:paddingTop="@dimen/asn_space_s"
+        android:paddingEnd="@dimen/asn_margin_screen"
+        android:paddingBottom="@dimen/asn_space_s"
+        android:textAlignment="center"
+        android:visibility="gone" />
+    <ListView
+        android:id="@+id/list_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/asn_margin_screen"
+        android:layout_marginTop="@dimen/asn_space_xs"
+        android:layout_marginEnd="@dimen/asn_margin_screen"
+        android:layout_marginBottom="@dimen/asn_margin_screen"
+        android:background="@drawable/asn_card"
+        android:cacheColorHint="@color/asn_transparent"
+        android:clipToOutline="true"
+        android:divider="@color/asn_divider"
+        android:dividerHeight="1dp"
+        android:fadingEdge="none"
+        android:listSelector="@android:color/transparent"
+        android:overScrollMode="never"
+        android:scrollbars="none"
+        android:visibility="gone" />
+</LinearLayout>

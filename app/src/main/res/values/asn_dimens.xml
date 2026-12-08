@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="asn_space_xs">4dp</dimen>
+    <dimen name="asn_space_s">8dp</dimen>
+    <dimen name="asn_space_m">12dp</dimen>
+    <dimen name="asn_space_l">16dp</dimen>
+
+    <dimen name="asn_margin_screen">16dp</dimen>
+    <dimen name="asn_card_padding">16dp</dimen>
+    <dimen name="asn_lang_label_gap">8dp</dimen>
+
+    <dimen name="asn_touch_min">48dp</dimen>
+    <dimen name="asn_search_height">52dp</dimen>
+    <dimen name="asn_appbar_height">64dp</dimen>
+    <dimen name="asn_list_item_min">56dp</dimen>
+
+    <dimen name="asn_radius_l">20dp</dimen>
+    <dimen name="asn_radius_full">999dp</dimen>
+
+    <dimen name="asn_icon_m">24dp</dimen>
+
+    <dimen name="asn_text_headline_m">24sp</dimen>
+    <dimen name="asn_text_headword">18sp</dimen>
+    <dimen name="asn_text_search">18sp</dimen>
+    <dimen name="asn_text_definition">14.5sp</dimen>
+    <dimen name="asn_text_body_m">14sp</dimen>
+</resources>

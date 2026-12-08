@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/asn_search_height"
+    android:layout_marginStart="@dimen/asn_margin_screen"
+    android:layout_marginTop="@dimen/asn_space_s"
+    android:layout_marginEnd="@dimen/asn_margin_screen"
+    android:layout_marginBottom="@dimen/asn_space_m"
+    android:background="@drawable/asn_search_bg"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/asn_space_l"
+    android:paddingEnd="@dimen/asn_space_xs">
+    <ImageView
+        android:layout_width="@dimen/asn_icon_m"
+        android:layout_height="@dimen/asn_icon_m"
+        android:importantForAccessibility="no"
+        android:src="@drawable/asn_ic_search" />
+    <EditText
+        android:id="@+id/edit_search_keyword"
+        style="@style/ASN.Text.Search"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/asn_space_m"
+        android:layout_weight="1"
+        android:background="@null"
+        android:gravity="center_vertical"
+        android:hint="@string/search_bar_hint"
+        android:imeOptions="actionSearch"
+        android:importantForAutofill="no"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:inputType="textPersonName"
+        android:maxLength="40"
+        android:maxLines="1"
+        android:paddingTop="0dp"
+        android:paddingBottom="0dp"
+        android:textColorHint="@color/asn_text_tertiary"
+        android:textColor="@color/asn_text_primary"
+        android:textCursorDrawable="@drawable/asn_cursor">
+        <requestFocus />
+    </EditText>
+    <ImageButton
+        android:id="@+id/clearKeywordButton"
+        style="@style/ASN.IconButton"
+        android:layout_width="@dimen/asn_touch_min"
+        android:layout_height="@dimen/asn_touch_min"
+        android:contentDescription="@string/clear_search"
+        android:src="@drawable/asn_ic_close"
+        android:visibility="gone" />
+</LinearLayout>

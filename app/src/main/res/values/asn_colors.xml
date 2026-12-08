@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="asn_bg_base">#121315</color>
+    <color name="asn_surface_1">#1C1D21</color>
+    <color name="asn_surface_2">#222328</color>
+    <color name="asn_surface_3">#2A2B31</color>
+
+    <color name="asn_text_primary">#E8E9EC</color>
+    <color name="asn_text_secondary">#A6A8B0</color>
+    <color name="asn_text_tertiary">#80838B</color>
+
+    <color name="asn_divider">#24252A</color>
+    <color name="asn_accent">#C9CCD6</color>
+    <color name="asn_link">#AEB4C6</color>
+    <color name="asn_selection_highlight">#668E93A3</color>
+    <color name="asn_transparent">#00000000</color>
+
+    <color name="ic_launcher_background">#1c1d21</color>
+    <color name="ic_launcher_foreground_fill">#f2f3f5</color>
+</resources>

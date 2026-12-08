@@ -1,0 +1,35 @@
+name: Build Debug APK
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Periksa mutu database kamus
+        run: python3 tools/check_db.py
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Build debug APK
+        run: |
+          chmod +x gradlew
+          ./gradlew clean testDebugUnitTest assembleDebug --no-daemon
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ASN Dict. v1.4 (debug)
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error

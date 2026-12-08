@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.ASN" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/asn_bg_base</item>
+        <item name="colorPrimaryDark">@color/asn_bg_base</item>
+        <item name="colorAccent">@color/asn_accent</item>
+        <item name="colorControlNormal">@color/asn_text_secondary</item>
+        <item name="colorControlActivated">@color/asn_accent</item>
+        <item name="colorControlHighlight">@color/asn_transparent</item>
+        <item name="android:colorBackground">@color/asn_bg_base</item>
+        <item name="android:windowBackground">@color/asn_bg_base</item>
+        <item name="android:textColorPrimary">@color/asn_text_primary</item>
+        <item name="android:textColorSecondary">@color/asn_text_secondary</item>
+        <item name="android:textColorTertiary">@color/asn_text_tertiary</item>
+        <item name="android:textColorHint">@color/asn_text_tertiary</item>
+        <item name="android:textColorHighlight">@color/asn_selection_highlight</item>
+        <item name="android:textColorLink">@color/asn_link</item>
+        <item name="android:statusBarColor">@color/asn_bg_base</item>
+        <item name="android:navigationBarColor">@color/asn_bg_base</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="android:textCursorDrawable" tools:targetApi="q">@drawable/asn_cursor</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="android:fontFamily">@font/manrope</item>
+        <item name="fontFamily">@font/manrope</item>
+    </style>
+
+    <style name="AppTheme" parent="Theme.ASN" />
+</resources>

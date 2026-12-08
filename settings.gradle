@@ -1,0 +1,19 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+// Gradle tidak mengizinkan nama proyek berakhiran titik, sehingga "ASN Dict." ditulis "ASN-Dict".
+rootProject.name = "ASN-Dict"
+include ':app'
