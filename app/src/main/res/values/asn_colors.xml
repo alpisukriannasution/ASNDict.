@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<color name="asn_bg">#121214</color>
+<color name="asn_panel">#1C1C1F</color>
+<color name="asn_line">#27272A</color>
+<color name="asn_chip">#3A3A40</color>
+<color name="asn_mute">#71717A</color>
+<color name="asn_sub">#A1A1AA</color>
+<color name="asn_ink">#E4E4E7</color>
+<color name="asn_accent">#F4F4F5</color>
+<color name="asn_selection_highlight">#993A3A40</color>
+<color name="asn_transparent">#00000000</color>
+</resources>

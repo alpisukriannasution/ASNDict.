@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pembatas entri: jarak ke tepi kontainer sama dengan jarak teks ke tepi kontainer. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="@dimen/asn_card_padding"
+    android:insetRight="@dimen/asn_card_padding">
+    <shape android:shape="rectangle">
+        <solid android:color="@color/asn_line" />
+    </shape>
+</inset>

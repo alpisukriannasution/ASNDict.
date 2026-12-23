@@ -1,0 +1,2 @@
+# Prioritas urutan arti (IND -> ENG). Format sama dengan sense_priority_en_id.txt.
+dalam: in | deep | interior | thoughtful

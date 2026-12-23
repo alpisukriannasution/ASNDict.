@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ASN Dict.</string>
+    <string name="meta_developer">Alpi Sukrian Nasution</string>
+    <string name="meta_company">ASN Project</string>
+    <string name="meta_suite">ASN Suite</string>
+    <string name="not_found">\"%1$s\" tidak ditemukan</string>
+    <string name="preparing">Menyiapkan kamus…</string>
+    <string name="db_error">Kamus gagal dibuka. Tutup lalu buka aplikasi lagi.</string>
+    <string name="lang_id">IND</string>
+    <string name="lang_en">ENG</string>
+    <string name="search_bar_hint">Cari di sini</string>
+    <string name="switch_language">Tukar bahasa</string>
+    <string name="clear_search">Hapus pencarian</string>
+</resources>

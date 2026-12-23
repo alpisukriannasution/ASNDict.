@@ -1,0 +1,250 @@
+# Prioritas urutan arti (ENG -> IND).
+# Format:  kata: kunci1 | kunci2 | kunci3
+# Arti yang memuat salah satu "gloss" (bagian terjemahan yang dipisah koma, tanpa
+# keterangan dalam kurung) berawalan kunci akan dipindah ke depan sesuai urutan kunci.
+# Arti yang tidak disebut tetap pada urutan aslinya di belakang. Urutan disusun
+# berdasarkan makna yang paling umum dipakai dalam bahasa sehari-hari.
+slip: tergelincir | slip | rok dalam | sarung bantal | memberikan
+take: mengambil | membawa | menerima | memerlukan | melakukan | menggunakan
+get: mendapat | memperoleh | menerima | mengambil | membeli | mengerti | menyuruh
+go: pergi | berangkat | berjalan | menjadi | lari | hilang
+make: membuat | membikin | menjadi | mengadakan | menjalankan
+set: kumpulan | perangkat | himpunan | setelan | perlengkapan | siap | atur
+run: lari | menjalankan | perjalanan | giliran bermain
+light: cahaya | lampu | terang | ringan | menyalakan | muda
+fine: sangat baik | halus | denda | mendenda | menyenangkan
+last: terakhir | yang terakhir | yang lalu | bertahan | mencukupi | penghabisan
+match: pertandingan | korek api | cocok | mencocokkan | tandingan
+mean: berarti | bermaksud | jahat
+miss: merindukan | kehilangan | nona | melalaikan
+fair: adil | cukup | pekan raya | lumayan | terang | cantik
+watch: arloji | menonton | memperhatikan | menjaga | mengamati
+right: benar | kanan | hak | tepat | keadilan
+case: kasus | perkara | keadaan | kotak | alasan
+bar: bar | batang | palang
+bear: menanggung | memikul | tahan | melahirkan | beruang
+beat: mengalahkan | memukul | denyut | gerakan irama
+bill: rekening | tagihan | uang kertas | rancangan undang-undang
+bit: sedikit | agak
+blow: meniup | pukulan | meledakkan
+bore: membosankan | membor | kaliber
+box: kotak | main tinju
+break: mematahkan | memecahkan | patah | istirahat | memutuskan | keretakan
+bright: terang | cerah | cerdas | cemerlang | gembira
+call: memanggil | menelepon | panggilan | menyebut | menamakan | kunjungan
+can: dapat | boleh | mampu | kaleng | pandai
+cap: topi | tutup | sumbat
+catch: menangkap | tangkapan | menyangkut | ketularan
+change: perubahan | mengubah | berubah | pergantian | menukarkan | uang kembali
+charge: ongkos | biaya | tuntutan | tuduhan | serangan
+check: memeriksa | cek
+clear: jelas | bersih | terang | jernih | kosong | bebas | membersihkan
+close: dekat | menutup | akhir | berakhir
+count: menghitung | hitungan | berarti | berlaku
+course: kursus | rangkaian pelajaran | jalan | mengalir
+cross: menyebrangi | menyebrang | palang | kayu salib | marah | bersilang
+cut: memotong | potongan | luka | iris
+date: tanggal | kencan | janji | berkencan | kurma
+dear: sayang | yang terhormat | mahal
+draw: menggambar | menarik | mengambil | seri
+drive: mengendarai | naik mobil | perjalanan
+drop: tetes | menjatuhkan | penurunan | menghentikan
+even: bahkan | rata | genap | sama | seri | pun
+fall: jatuh | turun | musim gugur | gugur | runtuh
+fast: cepat | puasa | berpuasa
+fit: pas | cocok dengan | pantas | sehat | mencocokkan | serangan tiba-tiba
+flat: datar | rata | flat
+fly: terbang | lalat | menerbangkan | mengibarkan
+form: bentuk | membentuk | formulir | terbentuk
+front: depan | muka | front
+hit: memukul | pukulan | mengenai | sukses
+issue: persoalan | isu | terbitan | mengeluarkan
+jam: kemacetan | selai | menyumbat | menjepit
+join: menjadi anggota | ikut serta dengan | menghubungkan | sambung
+just: hanya | baru saja | adil | benar-benar | tepat | persis
+keep: menyimpan | menjaga | memelihara | terus | menahan
+key: kunci | utama | penting | tombol jari | petunjuk
+kick: menendang | tendang | tendangan | sepak
+kill: membunuh | mematikan | menghilangkan
+lay: meletakkan | menempatkan | memasang | bertelur | menelurkan | awam
+leave: meninggalkan | pergi | membiarkan | cuti | menyerahkan
+let: membiarkan | menyewakan | mari
+lift: mengangkat | tumpangan | pengangkat
+like: seperti | suka | sama
+look: melihat | kelihatan | nampak | memandang | pandangan
+long: panjang | lama | rindu | ingin
+low: rendah | murah | sedikit | keji
+mind: pikiran | akal | ingatan | menghiraukan | menjaga | hati-hati
+mine: milikku | tambang | menambang | ranjau
+move: pindah | memindahkan | menggerakkan | langkah | perpindahan
+note: catatan | memperhatikan | nota | nada | uang kertas | surat
+object: benda | tujuan | sasaran | keberatan | menolak
+order: pesanan | perintah | urutan | memesan
+pay: membayar | bayar | upah | gaji | bayaran
+pick: memilih | memetik | mencungkil | yang terbaik
+place: tempat | menempatkan | tempat tinggal | jabatan | urusan
+plain: jelas | sederhana | biasa | dataran | daratan
+play: main | bermain | memainkan | permainan | sandiwara | bertanding
+point: titik | maksud | ujung | biji | pendapat
+post: pos | tonggak | jabatan | tempat tugas | memasang | menempatkan
+press: menekan | pers | tekanan | mendesak | menekankan | mencetak | memeras
+pull: menarik | tarikan | memetik
+push: mendorong | dorongan | menekan | mendesak
+put: menaruh | menempatkan | mengatakan | mengajukan | menyerahkan
+rate: tarip | kecepatan | kurs | angka | menilai | menaksir
+rest: istirahat | beristirahat | sisa | sandaran
+ring: cincin | dering | membunyikan | lingkaran | komplotan
+rise: kenaikan | terbit | bangkit
+roll: gulungan | menggulung | menggelinding | daftar
+round: bulat | ronde | babak | ronda
+row: baris | mendayung | deret | perdayungan
+rule: peraturan | kaidah | kebiasaan | memerintah | menguasai | memutuskan
+safe: aman | selamat | tidak berbahaya | peti besi | brankas
+sail: berlayar | layar | melayarkan | mengarungi
+scale: skala | sisik | tangga nada | mendaki | menimbang
+seat: tempat duduk | kursi | tempat | kedudukan
+see: melihat | mengerti | bertemu | menemui | mengunjungi | menjumpai | memeriksa | membaca | keuskupan
+sense: perasaan | arti | indera | pengertian | rasa | guna | pendirian
+serve: melayani | menghidangkan | menjalani | menjalankan | mengabdi kepada | giliran
+shed: bangsal | menumpahkan | menggugurkan | berganti bulu
+show: menunjukkan | memperlihatkan | pertunjukan | pameran | tontonan | acara
+sign: tanda | menandatangani | isyarat | pertanda | papan tanda
+sink: tenggelam | menenggelamkan | bak cuci | wastafel | merosot
+space: ruang | tempat | angkasa | spasi | antariksa
+spell: mengeja | mantra | musim | menggantikan | berarti
+square: persegi | kotak | segiempat | alun-alun | pangkat dua | kuadrat
+stand: berdiri | tegak | pendirian | kios | warung | tribune
+state: negara | keadaan | negara bagian
+stick: tongkat | batang | menempelkan | melekatkan | menusuk | memasukkan
+still: masih | tenang | keheningan | penyuling
+stock: persediaan | saham | ternak | air kaldu | menyediakan | mengisi | keturunan
+stop: berhenti | menghentikan | perhentian | penghentian | macet | menginap
+strike: memukul | pemogokan | mogok | menyambar | menabrak | menemukan | membentur | mencoret
+stroke: pukulan | serangan otak | gerak | sambaran | coretan | kayuhan
+study: belajar | mempelajari | pelajaran | kajian | mengkaji | penyelidikan | memikirkan
+swallow: menelan | teguk | menenggak | burung layang-layang | menerima
+swing: ayunan | mengayunkan | ayun | menggoyangkan | irama
+table: meja | tabel | daftar | menangguhkan
+tell: menceritakan | mengatakan | memberitahukan | menyuruh | mengetahui | mengadukan
+tie: dasi | mengikat | seri | pertalian | tali
+top: puncak | paling atas | teratas | tertinggi | utama | kap | tutup | gasing
+touch: menyentuh | sentuhan | sedikit | agak | suasana
+train: kereta api | latih | gembleng | deretan | rentetan
+turn: berbelok | giliran | belok | putaran | perubahan | bakat
+type: jenis | mengetik | golongan | tipe | huruf cetak
+wake: bangun | membangunkan | bangkit | berjaga semalam suntuk
+walk: berjalan | jalan-jalan | cara berjalan | mengantar | menjalani | jarak
+wave: gelombang | melambai | melambaikan | berkibar | mengombak
+well: baik | sehat | sumur | nah
+work: pekerjaan | kerja | kerjaan | karya | mengerjakan | menjalankan | mengolah | memfungsikan
+word: kata | perkataan | kabar | janji | pesan
+speak: berbicara | bicara | mengatakan | berkata | berpidato
+say: mengatakan | berkata | bilang | mengucapkan | kira-kira | suara
+give: memberi | memberikan | beri | menyumbang | menyampaikan | membayar | mengadakan | gaya-pegas
+tear: robek | air mata | berlinang
+fan: penggemar | kipas | mengipas | mengipasi
+band: grup | ben | pita | gerombolan
+bat: kelelawar | keluang | memukul
+bow: membungkuk | busur | haluan | tundukan | menundukkan kepala
+club: klub | gedung perkumpulan | pentung | memukul
+crane: derek | burung bangau | katrol
+dash: berlari | lari cepat | tanda hubung | garis | sedikit
+file: berkas | arsip | fail | menyimpan | mengajukan | kikir | mengikir
+fix: memperbaiki | menentukan | mengatur | menyediakan | kesulitan
+land: tanah | daratan | mendarat | negeri | mendaratkan
+lean: condong | menyandarkan | miring | kurus
+mass: massa | rakyat | besar-besaran | banyak sekali
+race: perlombaan | lomba | ras | pacuan | berlomba dengan
+reach: mencapai | sampai di | sampai pada | jangkauan | menyentuh | mendekati
+slide: meluncur | tergelincir | slide | perosotan | salindia | menyelipkan
+stable: stabil | kandang | seimbang | tetap | tabah hati
+strip: jalur | carik | bilah | bidang | mengupas | menelanjangi | menguliti
+tap: keran | ketukan | menepuk | menyadap | sentuh
+trade: perdagangan | berdagang | tukar-menukar | kejuruan | keterampilan
+trunk: batang pohon | peti | bagasi | belalai | tempat barang | tubuh
+vote: suara | pemilihan | memberikan suara untuk | hak memilih | mosi
+do: melakukan | mengerjakan | membuat | menyelesaikan | membereskan
+know: tahu | mengetahui | mengenal | menguasai
+think: berpikir | menganggap | menduga | memikirkan | pikir | kira
+want: ingin | menginginkan | menghendaki | membutuhkan | hendak | kebutuhan | kekurangan
+use: menggunakan | penggunaan | kegunaan | gunanya
+need: memerlukan | keperluan | harus
+feel: merasa | meraba | rasa | beranggapan
+try: mencoba | berusaha | usaha | percobaan | menguji | mencicipi | mengadili
+ask: menanyakan | tanya | meminta | minta | mengundang
+seem: kelihatannya | nampak | rupa-rupanya
+lose: kehilangan | kalah | hilang
+meet: bertemu | berjumpa | menemui | memenuhi | menjemput | mempertemukan | pertandingan
+learn: belajar | mempelajari | mendengar
+add: menambah | menambahkan | menjumlahkan | mengatakan lagi
+spend: mengeluarkan | menghabiskan | melewatkan | membuang-buang | belanja
+grow: tumbuh | bertambah | menjadi | menanam | memelihara | kembang
+open: buka | membuka | terbuka | terang-terangan | bebas | lepas | luar
+win: menang | memenangkan | kemenangan | memikat hati | mencari
+offer: menawarkan | tawaran | penawaran | memberikan | saran | usul
+remember: mengingat | ingat | menyampaikan salam
+love: cinta | mencintai | kasih | suka | kasih sayang | pacar | kekasih
+appear: muncul | tampak | kelihatan | tampil | terbit | menghadap
+buy: membeli | beli | pembelian | menyuap | menerima
+wait: menunggu | menangguhkan | masa menunggu
+die: mati | meninggal dunia | hampir mati | mata dadu
+send: mengirim | menyampaikan | mengutus | menyuruh | menurunkan
+good: baik | bagus | enak | sedap | lumayan | layak | cakap | kebaikan | kebajikan
+first: yang pertama | pertama-tama | satu | hadiah pertama
+great: besar | hebat | agung | terkenal | baik | senang | juara
+little: sedikit | kecil
+old: tua | lama | kuno | dahulu kala
+high: tinggi | mahal | besar | mabuk | ketinggian
+early: dini | pagi-pagi | lekas | muda
+young: muda | anak | masih baru
+few: beberapa | sedikit | segelintir | golongan kecil
+public: umum | publik | terbuka | khalayak | rakyat
+bad: buruk | jahat | jelek | tidak enak | busuk | susah
+thing: hal | sesuatu | benda
+people: orang-orang | masyarakat
+man: orang laki-laki | pria | laki-laki dewasa | manusia | suami
+life: hidup | kehidupan | nyawa | jiwa | riwayat hidup | umur
+number: nomor | bilangan | angka | berjumlah | menomori | hidangan
+sorry: maaf | ma'af | menyesal | menyedihkan
+since: sejak | semenjak | karena | dari
+so: begitu | jadi | sangat | demikian | sekali | juga
+about: tentang | mengenai | kira-kira | sekitar | hampir
+over: di atas | lebih dari | selesai | berakhir | sisa | lagi
+down: turun | murung | reda | surut | bulu burung
+back: belakang | punggung | sebelah belakang | sandaran | lama | menyokong | dukung
+sure: pasti | yakin | tentu | benar-benar
+dull: membosankan | tumpul | majal | pudar | sepi
+pet: hewan peliharaan | kesayangan | menimang | bercumbu-cumbuan
+seal: segel | anjing laut | meterai | menyegel | menutup | tanda | cap
+sheet: lembar | seperai
+sole: satu-satunya | tunggal | tapak kaki | tapak sepatu | ikan lidah
+stamp: perangko | cap | stempel | meterai | mengecap | ketukan kaki
+tank: tangki | tabung | mobil baja
+toast: roti panggang | bersulang | memanggang
+wax: lilin | malam | menjadi | menggosok dengan lilin
+yield: menghasilkan | hasil | menyerah | mengalah | memberi | rendemen
+mate: pasangan | jodoh | kawin | suami | istri | mengawinkan
+model: model | contoh | teladan | peragawati | merek | memperagakan
+party: pesta | partai | pihak | kelompok | berpesta
+present: sekarang | sekarang ini | hadiah | pemberian | mempersembahkan | hadir pada | waktu kini
+quarter: perempat | tiga bulan | kuartal | bagian | setalen
+range: kisaran | jarak | menyusun | bergerak
+record: catatan | rekor | mencatat | merekam | dokumen | riwayat | peringan hitam
+ruler: mistar | raja | penguasa
+scene: adegan | pemandangan | tempat kejadian | suasana
+screen: layar | tabir | sekat | menyaring | melindungi | memutar | menayangkan | kasa
+seed: benih | biji | bibit
+service: layanan | jasa | dinas | servis | kebaktian | tugas
+settle: menyelesaikan | membereskan | menyudahi | menempati | menentukan | menenangkan | menempatkan
+share: bagian | saham | andil | memberikan | bersama-sama mendiami
+short: pendek | singkat | tekor | korsleting | film pendek
+smell: bau | mencium | berbau | penciuman | aroma
+smoke: asap | merokok | rokok | menghisap
+soft: lembut | lunak | lembek | halus | empuk | lemah
+sort: jenis | macam | rupa | menyortir
+spirit: semangat | jiwa | roh | arwah | suasana | jin
+steam: uap | kukus | mengukus | tenaga
+stiff: kaku | keras | berat | kencang | sulit | kental | ketat | amat | mayat
+stretch: merentangkan | melonggarkan | bagian | masa | jangkauan | bidang
+subject: pokok | persoalan | topik | mata pelajaran | warganegara | pokok kalimat | mata kuliah
+trial: percobaan | pemeriksaan pengadilan | persidangan | sidang | uji | godaan
